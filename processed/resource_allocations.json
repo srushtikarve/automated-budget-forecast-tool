@@ -333,7 +333,7 @@
     "employee_id": "EMP0013",
     "employee_name": "Derek Sullivan",
     "project_number": "P00005",
-    "project_name": "Spectrum News Application Features",
+    "project_name": "News Application Features",
     "monthly_hours": {
       "Jan": 90,
       "Feb": 80,
@@ -355,7 +355,7 @@
     "employee_id": "EMP0021",
     "employee_name": "Chris Halverson",
     "project_number": "P00005",
-    "project_name": "Spectrum News Application Features",
+    "project_name": "News Application Features",
     "monthly_hours": {
       "Jan": 40,
       "Feb": 50,
@@ -377,7 +377,7 @@
     "employee_id": "EMP0027",
     "employee_name": "Vincent Tao",
     "project_number": "P00005",
-    "project_name": "Spectrum News Application Features",
+    "project_name": "News Application Features",
     "monthly_hours": {
       "Jan": 60,
       "Feb": 70,

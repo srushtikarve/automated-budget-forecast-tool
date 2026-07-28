@@ -51,7 +51,7 @@ def extract_roster(df):
     for _, row in df.iterrows():
         company = str(row['Company']).strip()
         # Anonymise the employer name for the public portfolio version
-        if company.lower() == 'spectrum':
+        if company.lower() in ('spectrum', 'techcorp original'):
             company = 'TechCorp'
         records.append({
             'employee_id':  str(row['Employee ID']).strip(),
@@ -80,6 +80,7 @@ def extract_projects(df):
         proj_name = str(row['Project Name']).strip()
         fund_bu   = str(row['Funding Business Unit']).strip()
         # Remove brand-specific references from project/BU names
+        proj_name = proj_name.replace('Spectrum News Application Features', 'News Application Features')
         proj_name = proj_name.replace('Spectrum News App Features', 'News App Features')
         proj_name = proj_name.replace('Sports Net - New App Build', 'Sports Platform - New App Build')
         fund_bu   = fund_bu.replace('Spectrum Networks', 'Networks')
@@ -117,11 +118,17 @@ def extract_allocations(df):
             raw = row.get(month)           # .get() won't crash if column missing
             monthly_hours[month] = clean(raw)
 
+        proj_name  = str(row['Project Name']).strip()
+        # Strip brand-specific names from project name column (mirrors extract_projects)
+        proj_name = proj_name.replace('Spectrum News Application Features', 'News Application Features')
+        proj_name = proj_name.replace('Spectrum News App Features', 'News App Features')
+        proj_name = proj_name.replace('Sports Net - New App Build', 'Sports Platform - New App Build')
+
         records.append({
             'employee_id':     eid,
             'employee_name':   str(row['Employee Name']).strip(),
             'project_number':  pnum,
-            'project_name':    str(row['Project Name']).strip(),
+            'project_name':    proj_name,
             'monthly_hours':   monthly_hours,
             # 3-month average already calculated in Excel — useful as a reference
             'q1_avg_hours':    clean(row.get('Current Avg (3 months) ')),
