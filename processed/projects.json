@@ -1,0 +1,182 @@
+[
+  {
+    "project_number": "P00001",
+    "project_name": "Billing Refunds",
+    "investment_category": "Customer Commitment",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Customer Operations",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00002",
+    "project_name": "Reliability",
+    "investment_category": "Customer Commitment",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00003",
+    "project_name": "New Mobile Features",
+    "investment_category": "Mobile Roadmap",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Product",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00004",
+    "project_name": "Buyflow Enhancements",
+    "investment_category": "Buyflow",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Sales & Marketing",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00005",
+    "project_name": "Spectrum News Application Features",
+    "investment_category": "News & Sports",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Spectrum Networks",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00006",
+    "project_name": "AI Chatbot Integration",
+    "investment_category": "IVR Enhancements",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00007",
+    "project_name": "AI Chatbot Implementation",
+    "investment_category": "IVR Enhancements",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Customer Operations",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00008",
+    "project_name": "Customer Billing Features",
+    "investment_category": "Self-Service - Platform",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00009",
+    "project_name": "3rd Party Application Integration",
+    "investment_category": "Seamless Entertainment",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Product",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00010",
+    "project_name": "WiFi Connectivity Experiences",
+    "investment_category": "Customer Commitment",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Product",
+    "asset_type": "Resources",
+    "month_long": 8
+  },
+  {
+    "project_number": "P00011",
+    "project_name": "Sports Net - New Application Build",
+    "investment_category": "News & Sports",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Spectrum Networks",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00012",
+    "project_name": "Customer Two Factor Authorization",
+    "investment_category": "Security",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00013",
+    "project_name": "Customer Journey Integration",
+    "investment_category": "Agent Tools",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00014",
+    "project_name": "CPE Enhancements & Testing",
+    "investment_category": "Network Upgrades",
+    "accounting_classification": "Capital Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 8
+  },
+  {
+    "project_number": "P00015",
+    "project_name": "Paid Time Off",
+    "investment_category": "General Operating Expense",
+    "accounting_classification": "Operating Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00016",
+    "project_name": "App/System Maintenance",
+    "investment_category": "Platform Maintenance",
+    "accounting_classification": "Operating Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00017",
+    "project_name": "Meetings",
+    "investment_category": "General Operating Expense",
+    "accounting_classification": "Operating Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00018",
+    "project_name": "Support",
+    "investment_category": "General Operating Expense",
+    "accounting_classification": "Operating Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00019",
+    "project_name": "Bug & Defect Fixes",
+    "investment_category": "Platform Maintenance",
+    "accounting_classification": "Operating Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  },
+  {
+    "project_number": "P00020",
+    "project_name": "Other",
+    "investment_category": "General Operating Expense",
+    "accounting_classification": "Operating Expense",
+    "funding_business_unit": "Technology",
+    "asset_type": "Resources",
+    "month_long": 12
+  }
+]

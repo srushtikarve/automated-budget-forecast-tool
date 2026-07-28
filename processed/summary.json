@@ -1,0 +1,14 @@
+{
+  "roster_count": 30,
+  "project_count": 20,
+  "allocation_rows": 103,
+  "aws_account_count": 45,
+  "employee_types": {
+    "FTE": 17,
+    "Contractor": 13
+  },
+  "project_classifications": {
+    "Capital Expense": 14,
+    "Operating Expense": 6
+  }
+}
