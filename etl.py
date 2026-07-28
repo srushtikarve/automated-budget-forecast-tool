@@ -49,13 +49,17 @@ def extract_roster(df):
     """
     records = []
     for _, row in df.iterrows():
+        company = str(row['Company']).strip()
+        # Anonymise the employer name for the public portfolio version
+        if company.lower() == 'spectrum':
+            company = 'TechCorp'
         records.append({
             'employee_id':  str(row['Employee ID']).strip(),
             'name':         str(row['Employee Name']).strip(),
             'title':        str(row['Title']).strip(),
             'type':         str(row['Type']).strip(),          # 'FTE' or 'Contractor'
             'hourly_rate':  float(row['Hourly Rate']),
-            'company':      str(row['Company']).strip(),
+            'company':      company,
             'location':     str(row['Location']).strip(),
             'supervisor_2': str(row['Supervisor 2']).strip(),
             'supervisor_3': str(row['Supervisor 3']).strip(),
@@ -73,12 +77,18 @@ def extract_projects(df):
     records = []
     for _, row in df.iterrows():
         month_val = row['Month Long ']   # note: trailing space in Excel header
+        proj_name = str(row['Project Name']).strip()
+        fund_bu   = str(row['Funding Business Unit']).strip()
+        # Remove brand-specific references from project/BU names
+        proj_name = proj_name.replace('Spectrum News App Features', 'News App Features')
+        proj_name = proj_name.replace('Sports Net - New App Build', 'Sports Platform - New App Build')
+        fund_bu   = fund_bu.replace('Spectrum Networks', 'Networks')
         records.append({
             'project_number':            str(row['Project Number']).strip(),
-            'project_name':              str(row['Project Name']).strip(),
+            'project_name':              proj_name,
             'investment_category':       str(row['Investment Category']).strip(),
             'accounting_classification': str(row['Accounting Classification']).strip(),
-            'funding_business_unit':     str(row['Funding Business Unit']).strip(),
+            'funding_business_unit':     fund_bu,
             'asset_type':                str(row['Asset Type']).strip(),
             # If the cell is blank/NaN default to 12 months
             'month_long': int(month_val) if clean(month_val) is not None else 12,
