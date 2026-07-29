@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Automated Budget and Forecast Tool
+# Automated Budget and Forecast Tool
 
 **A full-stack ETL pipeline and interactive dashboard for organizational budget forecasting**
 
@@ -11,15 +11,13 @@
 
 ---
 
-<img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" />
-
 *Ingests workforce and cloud infrastructure cost data, runs forward projections using statistical methods, and presents results through an interactive browser dashboard with scenario modeling.*
 
 </div>
 
 ---
 
-## 🎯 Overview
+## Overview
 
 This tool projects a full-year organizational budget using a **three-month average methodology** based on Q1 actuals (January–March). It covers:
 
@@ -36,7 +34,7 @@ This tool projects a full-year organizational budget using a **three-month avera
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────┐         ┌─────────────┐         ┌──────────────────┐
@@ -53,7 +51,7 @@ This tool projects a full-year organizational budget using a **three-month avera
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 automated-budget-forecast-tool/
@@ -79,7 +77,7 @@ automated-budget-forecast-tool/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Clone
@@ -103,7 +101,7 @@ python app.py
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -117,7 +115,7 @@ python app.py
 
 ---
 
-## 📈 Forecasting Methodology
+## Forecasting Methodology
 
 ### Resource Costs (Labor)
 
@@ -141,7 +139,7 @@ python app.py
 
 ---
 
-## 🖥️ Dashboard Features
+## Dashboard Features
 
 - **Overview** — Executive summary with total budget, CapEx/OpEx split, monthly charts
 - **Resource Forecast** — Project-level breakdown, stacked bars, cost tables
@@ -152,7 +150,7 @@ python app.py
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
@@ -164,7 +162,7 @@ python app.py
 
 ---
 
-## 📊 Data Model
+## Data Model
 
 The source Excel workbook contains 4 sheets:
 
@@ -177,7 +175,7 @@ The source Excel workbook contains 4 sheets:
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
