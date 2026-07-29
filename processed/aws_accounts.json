@@ -17,8 +17,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4246.666666666667,
-    "full_year_cost": 12740
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00002",
@@ -38,8 +38,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2163.3333333333335,
-    "full_year_cost": 6490
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00003",
@@ -59,8 +59,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 8756.666666666666,
-    "full_year_cost": 26270
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00004",
@@ -80,8 +80,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 3623.3333333333335,
-    "full_year_cost": 10870
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00005",
@@ -101,8 +101,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 5173.333333333333,
-    "full_year_cost": 15520
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00006",
@@ -122,8 +122,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 6816.666666666667,
-    "full_year_cost": 20450
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00007",
@@ -143,8 +143,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 1976.6666666666667,
-    "full_year_cost": 5930
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00008",
@@ -154,18 +154,18 @@
       "Jan": 3300.0,
       "Feb": 3150.0,
       "Mar": 3480.0,
-      "Apr": 3654.0,
-      "May": 3836.7000000000003,
-      "Jun": 4028.5350000000003,
-      "Jul": 4229.96175,
-      "Aug": 4441.4598375000005,
-      "Sep": 4663.532829375001,
-      "Oct": 4896.709470843751,
-      "Nov": 5141.544944385939,
-      "Dec": 5398.622191605236
+      "Apr": null,
+      "May": null,
+      "Jun": null,
+      "Jul": null,
+      "Aug": null,
+      "Sep": null,
+      "Oct": null,
+      "Nov": null,
+      "Dec": null
     },
-    "q1_avg_cost": 3310.0,
-    "full_year_cost": 50221.06602370993
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00009",
@@ -185,8 +185,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4133.333333333333,
-    "full_year_cost": 12400
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00010",
@@ -206,8 +206,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 7183.333333333333,
-    "full_year_cost": 21550
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00011",
@@ -217,18 +217,18 @@
       "Jan": 2800.0,
       "Feb": 2650.0,
       "Mar": 2920.0,
-      "Apr": 3066.0,
-      "May": 3219.3,
-      "Jun": 3380.2650000000003,
-      "Jul": 3549.2782500000003,
-      "Aug": 3726.7421625000006,
-      "Sep": 3913.079270625001,
-      "Oct": 4108.7332341562515,
-      "Nov": 4314.1698958640645,
-      "Dec": 4529.878390657268
+      "Apr": null,
+      "May": null,
+      "Jun": null,
+      "Jul": null,
+      "Aug": null,
+      "Sep": null,
+      "Oct": null,
+      "Nov": null,
+      "Dec": null
     },
-    "q1_avg_cost": 2790.0,
-    "full_year_cost": 42177.44620380258
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00012",
@@ -248,8 +248,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 5516.666666666667,
-    "full_year_cost": 16550
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00013",
@@ -269,8 +269,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4616.666666666667,
-    "full_year_cost": 13850
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00014",
@@ -290,8 +290,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 1233.3333333333333,
-    "full_year_cost": 3700
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00015",
@@ -311,8 +311,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 3916.6666666666665,
-    "full_year_cost": 11750
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00016",
@@ -332,8 +332,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2443.3333333333335,
-    "full_year_cost": 7330
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00017",
@@ -353,8 +353,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 6083.333333333333,
-    "full_year_cost": 18250
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00018",
@@ -374,8 +374,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 3050.0,
-    "full_year_cost": 9150
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00019",
@@ -395,8 +395,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 1800.0,
-    "full_year_cost": 5400
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00020",
@@ -416,8 +416,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 5816.666666666667,
-    "full_year_cost": 17450
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00021",
@@ -437,8 +437,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 976.6666666666666,
-    "full_year_cost": 2930
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00022",
@@ -458,8 +458,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4400.0,
-    "full_year_cost": 13200
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00023",
@@ -479,8 +479,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 1490.0,
-    "full_year_cost": 4470
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00024",
@@ -500,8 +500,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 7583.333333333333,
-    "full_year_cost": 22750
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00025",
@@ -521,8 +521,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2716.6666666666665,
-    "full_year_cost": 8150
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00026",
@@ -542,8 +542,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 3416.6666666666665,
-    "full_year_cost": 10250
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00027",
@@ -553,18 +553,18 @@
       "Jan": 1100.0,
       "Feb": 1250.0,
       "Mar": 1050.0,
-      "Apr": 1102.5,
-      "May": 1157.625,
-      "Jun": 1215.5062500000001,
-      "Jul": 1276.2815625000003,
-      "Aug": 1340.0956406250004,
-      "Sep": 1407.1004226562504,
-      "Oct": 1477.455443789063,
-      "Nov": 1551.3282159785163,
-      "Dec": 1628.8946267774422
+      "Apr": null,
+      "May": null,
+      "Jun": null,
+      "Jul": null,
+      "Aug": null,
+      "Sep": null,
+      "Oct": null,
+      "Nov": null,
+      "Dec": null
     },
-    "q1_avg_cost": 1133.3333333333333,
-    "full_year_cost": 15556.787162326274
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00028",
@@ -584,8 +584,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4833.333333333333,
-    "full_year_cost": 14500
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00029",
@@ -605,8 +605,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2200.0,
-    "full_year_cost": 6600
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00030",
@@ -626,8 +626,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 873.3333333333334,
-    "full_year_cost": 2620
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00031",
@@ -647,8 +647,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4290.0,
-    "full_year_cost": 12870
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00032",
@@ -668,8 +668,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 6150.0,
-    "full_year_cost": 18450
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00033",
@@ -689,8 +689,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4450.0,
-    "full_year_cost": 13350
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00034",
@@ -710,8 +710,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2550.0,
-    "full_year_cost": 7650
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00035",
@@ -731,8 +731,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 3825.0,
-    "full_year_cost": 11475
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00036",
@@ -752,8 +752,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 5525.0,
-    "full_year_cost": 16575
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00037",
@@ -773,8 +773,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4925.0,
-    "full_year_cost": 14775
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00038",
@@ -794,8 +794,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4275.0,
-    "full_year_cost": 12825
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00039",
@@ -815,8 +815,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 5150.0,
-    "full_year_cost": 15450
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00040",
@@ -836,8 +836,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2975.0,
-    "full_year_cost": 8925
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00041",
@@ -857,8 +857,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2650.0,
-    "full_year_cost": 7950
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00042",
@@ -878,8 +878,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 3100.0,
-    "full_year_cost": 9300
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00043",
@@ -899,8 +899,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4150.0,
-    "full_year_cost": 12450
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00044",
@@ -920,8 +920,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 4650.0,
-    "full_year_cost": 13950
+    "q1_avg_cost": null,
+    "full_year_cost": null
   },
   {
     "account_number": "AWS00045",
@@ -941,7 +941,7 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_cost": 2350.0,
-    "full_year_cost": 7050
+    "q1_avg_cost": null,
+    "full_year_cost": null
   }
 ]

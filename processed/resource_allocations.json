@@ -18,8 +18,8 @@
       "Nov": 100.0,
       "Dec": 70.0
     },
-    "q1_avg_hours": 90.0,
-    "full_year_hours": 970
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0012",
@@ -40,8 +40,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 73.33333333333333,
-    "full_year_hours": 220
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0020",
@@ -62,8 +62,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 43.333333333333336,
-    "full_year_hours": 130
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0028",
@@ -84,8 +84,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 76.66666666666667,
-    "full_year_hours": 230
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0001",
@@ -106,8 +106,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 60.0,
-    "full_year_hours": 180
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0006",
@@ -128,8 +128,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 50.0,
-    "full_year_hours": 150
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0011",
@@ -150,8 +150,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 63.333333333333336,
-    "full_year_hours": 190
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0017",
@@ -172,8 +172,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 80.0,
-    "full_year_hours": 240
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0025",
@@ -194,8 +194,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 53.333333333333336,
-    "full_year_hours": 160
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0002",
@@ -216,8 +216,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 83.33333333333333,
-    "full_year_hours": 250
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0014",
@@ -238,8 +238,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 63.333333333333336,
-    "full_year_hours": 190
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0018",
@@ -260,8 +260,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 66.66666666666667,
-    "full_year_hours": 200
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0009",
@@ -282,8 +282,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 103.33333333333333,
-    "full_year_hours": 310
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0015",
@@ -304,8 +304,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0018",
@@ -326,8 +326,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 53.333333333333336,
-    "full_year_hours": 160
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0013",
@@ -348,8 +348,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 86.66666666666667,
-    "full_year_hours": 260
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0021",
@@ -370,8 +370,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 43.333333333333336,
-    "full_year_hours": 130
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0027",
@@ -392,8 +392,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 63.333333333333336,
-    "full_year_hours": 190
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0001",
@@ -414,8 +414,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0008",
@@ -436,8 +436,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 80.0,
-    "full_year_hours": 240
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0016",
@@ -458,8 +458,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 43.333333333333336,
-    "full_year_hours": 130
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0023",
@@ -480,8 +480,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 63.333333333333336,
-    "full_year_hours": 190
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0008",
@@ -502,8 +502,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 80.0,
-    "full_year_hours": 240
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0023",
@@ -524,8 +524,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0030",
@@ -546,8 +546,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 53.333333333333336,
-    "full_year_hours": 160
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0003",
@@ -568,8 +568,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0012",
@@ -590,8 +590,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 80.0,
-    "full_year_hours": 240
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0019",
@@ -612,8 +612,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 83.33333333333333,
-    "full_year_hours": 250
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0006",
@@ -634,8 +634,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 50.0,
-    "full_year_hours": 150
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0014",
@@ -656,8 +656,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 36.666666666666664,
-    "full_year_hours": 110
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0024",
@@ -678,8 +678,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 80.0,
-    "full_year_hours": 240
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0005",
@@ -700,8 +700,8 @@
       "Nov": 0.0,
       "Dec": 0.0
     },
-    "q1_avg_hours": 76.66666666666667,
-    "full_year_hours": 230
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0011",
@@ -722,8 +722,8 @@
       "Nov": 0.0,
       "Dec": 0.0
     },
-    "q1_avg_hours": 60.0,
-    "full_year_hours": 180
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0025",
@@ -744,14 +744,14 @@
       "Nov": 0.0,
       "Dec": 0.0
     },
-    "q1_avg_hours": 66.66666666666667,
-    "full_year_hours": 200
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0013",
     "employee_name": "Derek Sullivan",
     "project_number": "P00011",
-    "project_name": "Sports Net - New Application Build",
+    "project_name": "Sports Platform - New App Build",
     "monthly_hours": {
       "Jan": 70,
       "Feb": 80,
@@ -766,14 +766,14 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 73.33333333333333,
-    "full_year_hours": 220
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0021",
     "employee_name": "Chris Halverson",
     "project_number": "P00011",
-    "project_name": "Sports Net - New Application Build",
+    "project_name": "Sports Platform - New App Build",
     "monthly_hours": {
       "Jan": 80,
       "Feb": 70,
@@ -788,14 +788,14 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 76.66666666666667,
-    "full_year_hours": 230
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0027",
     "employee_name": "Vincent Tao",
     "project_number": "P00011",
-    "project_name": "Sports Net - New Application Build",
+    "project_name": "Sports Platform - New App Build",
     "monthly_hours": {
       "Jan": 60,
       "Feb": 70,
@@ -810,8 +810,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 70.0,
-    "full_year_hours": 210
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0003",
@@ -832,8 +832,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 53.333333333333336,
-    "full_year_hours": 160
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0016",
@@ -854,8 +854,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 76.66666666666667,
-    "full_year_hours": 230
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0029",
@@ -876,8 +876,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 83.33333333333333,
-    "full_year_hours": 250
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0007",
@@ -898,8 +898,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 116.66666666666667,
-    "full_year_hours": 350
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0015",
@@ -920,8 +920,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 83.33333333333333,
-    "full_year_hours": 250
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0020",
@@ -942,8 +942,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0030",
@@ -964,8 +964,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 46.666666666666664,
-    "full_year_hours": 140
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0005",
@@ -986,8 +986,8 @@
       "Nov": 0.0,
       "Dec": 0.0
     },
-    "q1_avg_hours": 63.333333333333336,
-    "full_year_hours": 0
+    "q1_avg_hours": null,
+    "full_year_hours": 0.0
   },
   {
     "employee_id": "EMP0010",
@@ -1008,8 +1008,8 @@
       "Nov": 0.0,
       "Dec": 0.0
     },
-    "q1_avg_hours": 83.33333333333333,
-    "full_year_hours": 250
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0026",
@@ -1030,8 +1030,8 @@
       "Nov": 0.0,
       "Dec": 0.0
     },
-    "q1_avg_hours": 96.66666666666667,
-    "full_year_hours": 290
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0029",
@@ -1052,8 +1052,8 @@
       "Nov": 0.0,
       "Dec": 0.0
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0001",
@@ -1074,8 +1074,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0002",
@@ -1096,8 +1096,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0003",
@@ -1118,8 +1118,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0004",
@@ -1140,8 +1140,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0005",
@@ -1162,8 +1162,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0006",
@@ -1184,8 +1184,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0007",
@@ -1206,8 +1206,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0011",
@@ -1228,8 +1228,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 6.666666666666667,
-    "full_year_hours": 20
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0012",
@@ -1250,8 +1250,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 6.666666666666667,
-    "full_year_hours": 20
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0013",
@@ -1272,8 +1272,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 0.0,
-    "full_year_hours": 0
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0014",
@@ -1294,8 +1294,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 0.0,
-    "full_year_hours": 0
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0015",
@@ -1316,8 +1316,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 0.0,
-    "full_year_hours": 0
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0016",
@@ -1338,8 +1338,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0017",
@@ -1360,8 +1360,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0018",
@@ -1382,8 +1382,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0019",
@@ -1404,8 +1404,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0020",
@@ -1426,8 +1426,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0021",
@@ -1448,8 +1448,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0022",
@@ -1470,8 +1470,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0023",
@@ -1492,8 +1492,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0024",
@@ -1514,8 +1514,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0025",
@@ -1536,8 +1536,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0026",
@@ -1558,8 +1558,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 6.666666666666667,
-    "full_year_hours": 20
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0027",
@@ -1580,8 +1580,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 6.666666666666667,
-    "full_year_hours": 20
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0028",
@@ -1602,8 +1602,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0029",
@@ -1624,8 +1624,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0030",
@@ -1646,8 +1646,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0002",
@@ -1668,8 +1668,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 36.666666666666664,
-    "full_year_hours": 110
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0010",
@@ -1690,8 +1690,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 76.66666666666667,
-    "full_year_hours": 230
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0014",
@@ -1712,8 +1712,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 60.0,
-    "full_year_hours": 180
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0019",
@@ -1734,8 +1734,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0024",
@@ -1756,8 +1756,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0026",
@@ -1778,8 +1778,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0001",
@@ -1800,8 +1800,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0003",
@@ -1822,8 +1822,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 30.0,
-    "full_year_hours": 90
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0007",
@@ -1844,8 +1844,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 23.333333333333332,
-    "full_year_hours": 70
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0011",
@@ -1866,8 +1866,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 30.0,
-    "full_year_hours": 90
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0015",
@@ -1888,8 +1888,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0018",
@@ -1910,8 +1910,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0020",
@@ -1932,8 +1932,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0021",
@@ -1954,8 +1954,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0022",
@@ -1976,8 +1976,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0024",
@@ -1998,8 +1998,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0027",
@@ -2020,8 +2020,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0006",
@@ -2042,8 +2042,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0016",
@@ -2064,8 +2064,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0022",
@@ -2086,8 +2086,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 43.333333333333336,
-    "full_year_hours": 130
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0023",
@@ -2108,8 +2108,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0030",
@@ -2130,8 +2130,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 40.0,
-    "full_year_hours": 120
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0004",
@@ -2152,8 +2152,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 50.0,
-    "full_year_hours": 150
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0009",
@@ -2174,8 +2174,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0017",
@@ -2196,8 +2196,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 60.0,
-    "full_year_hours": 180
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0025",
@@ -2218,8 +2218,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 20.0,
-    "full_year_hours": 60
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0028",
@@ -2240,8 +2240,8 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 63.333333333333336,
-    "full_year_hours": 190
+    "q1_avg_hours": null,
+    "full_year_hours": null
   },
   {
     "employee_id": "EMP0022",
@@ -2262,7 +2262,7 @@
       "Nov": null,
       "Dec": null
     },
-    "q1_avg_hours": 56.666666666666664,
-    "full_year_hours": 170
+    "q1_avg_hours": null,
+    "full_year_hours": null
   }
 ]
