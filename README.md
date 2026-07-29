@@ -36,44 +36,58 @@ This tool projects a full-year organizational budget using a **three-month avera
 
 ## Architecture
 
-```
-┌─────────────────┐         ┌─────────────┐         ┌──────────────────┐
-│  Excel Source   │────────▶│   etl.py    │────────▶│  processed/*.json │
-│  (4 sheets)     │  Extract │  Transform  │  Load   │  (5 JSON files)  │
-└─────────────────┘         └─────────────┘         └────────┬─────────┘
-                                                              │
-                                                              ▼
-┌─────────────────┐         ┌─────────────┐         ┌──────────────────┐
-│    Browser      │◀────────│   app.py    │◀────────│   Flask REST API  │
-│  (Dashboard)    │  HTTP    │  (Flask)    │  Reads   │   /api/all       │
-└─────────────────┘         └─────────────┘         └──────────────────┘
-```
+<table>
+<tr>
+<td align="center" style="background:#e3f2fd;padding:16px;border-radius:8px;">
+<strong>Excel Source</strong><br/><sub>4 sheets</sub>
+</td>
+<td align="center">→<br/><sub>Extract</sub></td>
+<td align="center" style="background:#fff3e0;padding:16px;border-radius:8px;">
+<strong>etl.py</strong><br/><sub>Transform</sub>
+</td>
+<td align="center">→<br/><sub>Load</sub></td>
+<td align="center" style="background:#e8f5e9;padding:16px;border-radius:8px;">
+<strong>processed/*.json</strong><br/><sub>5 JSON files</sub>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" style="background:#e8f5e9;padding:16px;border-radius:8px;">
+<strong>processed/*.json</strong><br/><sub>Data store</sub>
+</td>
+<td align="center">→<br/><sub>Reads</sub></td>
+<td align="center" style="background:#f3e5f5;padding:16px;border-radius:8px;">
+<strong>app.py</strong><br/><sub>Flask REST API</sub>
+</td>
+<td align="center">→<br/><sub>HTTP</sub></td>
+<td align="center" style="background:#e3f2fd;padding:16px;border-radius:8px;">
+<strong>Browser</strong><br/><sub>Dashboard UI</sub>
+</td>
+</tr>
+</table>
 
 ---
 
 ## Project Structure
 
-```
-automated-budget-forecast-tool/
-├── data/
-│   └── sample_data.xlsx            # Source workbook (4 sheets)
-├── processed/                      # ETL output — JSON served by Flask
-│   ├── roster.json                 # 30 employees
-│   ├── projects.json               # 20 projects
-│   ├── resource_allocations.json   # 103 employee-project rows
-│   ├── aws_accounts.json           # 45 cloud accounts
-│   └── summary.json                # Metadata & breakdowns
-├── static/
-│   └── index.html                  # Frontend dashboard (single-page app)
-├── .vscode/
-│   └── launch.json                 # F5 launches Flask + opens browser
-├── app.py                          # Flask web server & REST API
-├── etl.py                          # ETL pipeline (Excel → JSON)
-├── requirements.txt                # Python dependencies (pinned)
-├── LICENSE                         # MIT
-├── CONTRIBUTING.md                 # Contribution guidelines
-└── README.md
-```
+<table>
+<tr><th>Path</th><th>Description</th></tr>
+<tr><td><code>data/sample_data.xlsx</code></td><td>Source workbook (4 sheets)</td></tr>
+<tr><td><code>processed/roster.json</code></td><td>30 employees</td></tr>
+<tr><td><code>processed/projects.json</code></td><td>20 projects</td></tr>
+<tr><td><code>processed/resource_allocations.json</code></td><td>103 employee-project time rows</td></tr>
+<tr><td><code>processed/aws_accounts.json</code></td><td>45 cloud accounts</td></tr>
+<tr><td><code>processed/summary.json</code></td><td>Metadata & breakdowns</td></tr>
+<tr><td><code>static/index.html</code></td><td>Frontend dashboard (single-page app)</td></tr>
+<tr><td><code>app.py</code></td><td>Flask web server & REST API</td></tr>
+<tr><td><code>etl.py</code></td><td>ETL pipeline (Excel → JSON)</td></tr>
+<tr><td><code>requirements.txt</code></td><td>Python dependencies (pinned versions)</td></tr>
+<tr><td><code>.vscode/launch.json</code></td><td>F5 launches Flask + opens browser</td></tr>
+<tr><td><code>LICENSE</code></td><td>MIT</td></tr>
+<tr><td><code>CONTRIBUTING.md</code></td><td>Contribution guidelines</td></tr>
+</table>
 
 ---
 
