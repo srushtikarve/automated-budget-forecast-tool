@@ -8,6 +8,7 @@
 [![Flask](https://img.shields.io/badge/Flask-3.1-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
 [![Chart.js](https://img.shields.io/badge/Chart.js-4.x-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)](https://www.chartjs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![Built with Kiro](https://img.shields.io/badge/Built%20with-AWS%20Kiro-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://kiro.dev)
 
 ---
 
@@ -173,6 +174,7 @@ python app.py
 | Frontend | Vanilla JavaScript | DOM manipulation, data transformation |
 | Charts | Chart.js 4.x | Bar, doughnut, line charts |
 | Styling | CSS3 (no framework) | Responsive grid layout |
+| Dev Environment | AWS Kiro | AI-assisted development, code generation, and debugging |
 
 ---
 
@@ -197,6 +199,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-**Built as a data science portfolio project demonstrating ETL pipelines, REST APIs, and interactive data visualization.**
+**Built as a data science portfolio project demonstrating ETL pipelines, REST APIs, and interactive data visualization. Developed with [AWS Kiro](https://kiro.dev) as an AI-assisted coding environment.**
 
 </div>
