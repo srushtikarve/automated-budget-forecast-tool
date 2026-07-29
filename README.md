@@ -1,94 +1,190 @@
-# Automated Budget and Forecast Tool
+<div align="center">
 
-A full-stack budget planning and forecasting dashboard built with Python (Flask) and vanilla JavaScript. Designed to ingest workforce and cloud infrastructure cost data, run forward projections, and present results through an interactive browser dashboard.
+# 📊 Automated Budget and Forecast Tool
 
-## What This Project Demonstrates
+**A full-stack ETL pipeline and interactive dashboard for organizational budget forecasting**
 
-- **ETL pipeline** — reads raw Excel data, transforms it into structured JSON, and loads it to a local data store
-- **REST API** — Flask server exposes data through clean HTTP endpoints
-- **Frontend dashboard** — interactive charts, tables, and scenario modeling built with Chart.js
-- **Forecasting logic** — 3-month average methodology with seasonality adjustments, PTO distribution, and budget cap enforcement
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![Flask](https://img.shields.io/badge/Flask-3.1-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
+[![Chart.js](https://img.shields.io/badge/Chart.js-4.x-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)](https://www.chartjs.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-## Project Structure
+---
+
+<img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" />
+
+*Ingests workforce and cloud infrastructure cost data, runs forward projections using statistical methods, and presents results through an interactive browser dashboard with scenario modeling.*
+
+</div>
+
+---
+
+## 🎯 Overview
+
+This tool projects a full-year organizational budget using a **three-month average methodology** based on Q1 actuals (January–March). It covers:
+
+- **30 employees** (17 FTEs, 13 contractors) across 8 U.S. states and India
+- **20 projects** classified as Capital Expense or Operating Expense
+- **45 cloud accounts** with growth modeling and budget cap enforcement
+
+| Metric | Value |
+|--------|-------|
+| Projected Full-Year Budget | ~$7.1M |
+| Resource Costs | ~$5.1M |
+| Cloud Hosting | ~$2.1M (capped) |
+| Forecast Horizon | Apr–Dec 2026 |
+
+---
+
+## 🏗️ Architecture
+
+```
+┌─────────────────┐         ┌─────────────┐         ┌──────────────────┐
+│  Excel Source   │────────▶│   etl.py    │────────▶│  processed/*.json │
+│  (4 sheets)     │  Extract │  Transform  │  Load   │  (5 JSON files)  │
+└─────────────────┘         └─────────────┘         └────────┬─────────┘
+                                                              │
+                                                              ▼
+┌─────────────────┐         ┌─────────────┐         ┌──────────────────┐
+│    Browser      │◀────────│   app.py    │◀────────│   Flask REST API  │
+│  (Dashboard)    │  HTTP    │  (Flask)    │  Reads   │   /api/all       │
+└─────────────────┘         └─────────────┘         └──────────────────┘
+```
+
+---
+
+## 📁 Project Structure
 
 ```
 automated-budget-forecast-tool/
 ├── data/
-│   └── sample_data.xlsx          # Source data (Excel workbook with 4 sheets)
-├── processed/                    # ETL output (JSON files served by Flask)
-│   ├── roster.json
-│   ├── projects.json
-│   ├── resource_allocations.json
-│   ├── aws_accounts.json
-│   └── summary.json
+│   └── sample_data.xlsx            # Source workbook (4 sheets)
+├── processed/                      # ETL output — JSON served by Flask
+│   ├── roster.json                 # 30 employees
+│   ├── projects.json               # 20 projects
+│   ├── resource_allocations.json   # 103 employee-project rows
+│   ├── aws_accounts.json           # 45 cloud accounts
+│   └── summary.json                # Metadata & breakdowns
 ├── static/
-│   └── index.html                # Frontend dashboard
-├── etl.py                        # Extract-Transform-Load pipeline
-├── app.py                        # Flask web server
+│   └── index.html                  # Frontend dashboard (single-page app)
+├── .vscode/
+│   └── launch.json                 # F5 launches Flask + opens browser
+├── app.py                          # Flask web server & REST API
+├── etl.py                          # ETL pipeline (Excel → JSON)
+├── requirements.txt                # Python dependencies (pinned)
+├── LICENSE                         # MIT
+├── CONTRIBUTING.md                 # Contribution guidelines
 └── README.md
 ```
 
-## Setup and Running
+---
 
-**1. Install dependencies**
-```bash
-pip install flask pandas openpyxl
-```
+## 🚀 Quick Start
 
-**2. Run the ETL pipeline** (converts Excel → JSON)
 ```bash
+# 1. Clone
+git clone https://github.com/srushtikarve/automated-budget-forecast-tool.git
+cd automated-budget-forecast-tool
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run the ETL pipeline (Excel → JSON)
 python etl.py
-```
 
-**3. Start the Flask server**
-```bash
+# 4. Start the Flask server
 python app.py
+
+# 5. Open in browser
+# → http://localhost:5000
 ```
 
-**4. Open the dashboard**
+**VS Code users:** Just press **F5** — the included `launch.json` starts Flask and opens the browser automatically.
 
-Navigate to `http://localhost:5000` in your browser.
+---
 
-## Data Model
+## 📡 API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/` | Serves the dashboard UI |
+| `GET` | `/api/summary` | Dataset metadata (counts, breakdowns) |
+| `GET` | `/api/roster` | All 30 employee records |
+| `GET` | `/api/projects` | All 20 project records |
+| `GET` | `/api/allocations` | 103 employee-project time allocations |
+| `GET` | `/api/aws` | 45 cloud account cost records |
+| `GET` | `/api/all` | All datasets in a single response |
+
+---
+
+## 📈 Forecasting Methodology
+
+### Resource Costs (Labor)
+
+| Component | Method |
+|-----------|--------|
+| Base hours | 3-month average (Jan–Mar) |
+| Variance | ±10 hours/month random |
+| Seasonality | Jun 90%, Jul 85%, Aug 90%, Nov 90%, Dec 80% |
+| PTO distribution | FTE: 160 hrs/yr, Contractor: 120 hrs/yr, weighted by seasonal demand |
+| Project wind-down | 8-month projects end after Aug; freed hours redistribute at +20% |
+| Cost formula | `hours × hourly_rate` per employee per project per month |
+
+### Cloud Infrastructure Costs
+
+| Component | Method |
+|-----------|--------|
+| Standard accounts (42) | 3-month average ± $300 variance × seasonality |
+| Growth accounts (3) | 5% compound month-over-month × seasonality |
+| Budget cap | $2.1M annual maximum — proportional scale-down if exceeded |
+| Seasonality | Summer 93–95%, December 90% |
+
+---
+
+## 🖥️ Dashboard Features
+
+- **Overview** — Executive summary with total budget, CapEx/OpEx split, monthly charts
+- **Resource Forecast** — Project-level breakdown, stacked bars, cost tables
+- **Cloud Hosting** — Monthly spend vs. budget cap, growth account trajectories
+- **Detail Tables** — Full 12-month data with CSV export
+- **Scenario Builder** — Drag-and-drop what-if modeling (add projects, adjust rates, end projects early)
+- **One Pager** — Customizable PDF-ready executive presentation
+
+---
+
+## 🛠️ Technologies
+
+| Layer | Technology | Purpose |
+|-------|-----------|---------|
+| ETL | Python, pandas, openpyxl | Extract from Excel, transform, load to JSON |
+| Backend | Flask | REST API, static file serving |
+| Frontend | Vanilla JavaScript | DOM manipulation, data transformation |
+| Charts | Chart.js 4.x | Bar, doughnut, line charts |
+| Styling | CSS3 (no framework) | Responsive grid layout |
+
+---
+
+## 📊 Data Model
 
 The source Excel workbook contains 4 sheets:
 
-| Sheet | Description | Rows |
-|---|---|---|
-| Roster | 30 employees with hourly rates, types, and org hierarchy | 30 |
-| Project List | 20 projects with classifications (CapEx/OpEx) and business units | 20 |
-| Employee Time Allocation | Hours per employee per project per month (Jan–Dec) | 103 |
-| AWS Model | Cloud account monthly costs tied to employee owners | 45 |
+| Sheet | Records | Key Fields |
+|-------|---------|------------|
+| Roster | 30 | employee_id, name, type, hourly_rate, location |
+| Project List | 20 | project_number, name, classification, business_unit, duration |
+| Employee Time Allocation | 103 | employee_id, project_number, monthly_hours (Jan–Dec) |
+| Cloud Model | 45 | account_number, employee_id, monthly_costs (Jan–Dec) |
 
-## API Endpoints
+---
 
-| Endpoint | Description |
-|---|---|
-| `GET /` | Serves the dashboard HTML |
-| `GET /api/summary` | Dataset counts and breakdowns |
-| `GET /api/roster` | All employee records |
-| `GET /api/projects` | All project records |
-| `GET /api/allocations` | Employee-project time allocations |
-| `GET /api/aws` | AWS account cost data |
-| `GET /api/all` | All datasets in one response |
+## 📝 License
 
-## Forecasting Methodology
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
-### Resource Costs (Apr–Dec forecast)
-- Base: 3-month average hours (Jan–Mar actuals) ± random variance
-- Seasonality: reduced hours in summer (Jul: 85%, Jun/Aug: 90%) and year-end (Nov: 90%, Dec: 80%)
-- PTO: FTEs allocated 160 hrs/year, Contractors 120 hrs/year, weighted by seasonal demand
-- Project wind-down: projects with `month_long = 8` end after August; freed hours redistribute to active projects
+---
 
-### AWS Costs (Apr–Dec forecast)
-- Standard accounts (42): 3-month average ± $300 variance × AWS seasonality
-- Growth accounts (3): compound 5% month-over-month growth × AWS seasonality
-- Budget cap: $2.1M annual maximum; if projections exceed cap, all forecast values scale down proportionally
+<div align="center">
 
-## Technologies
+**Built as a data science portfolio project demonstrating ETL pipelines, REST APIs, and interactive data visualization.**
 
-- **Python 3** — ETL pipeline and web server
-- **pandas** — Excel parsing and data transformation
-- **Flask** — REST API and static file serving
-- **Chart.js** — Bar, doughnut, and line charts
-- **Vanilla JavaScript** — No frontend framework; direct DOM manipulation
+</div>
